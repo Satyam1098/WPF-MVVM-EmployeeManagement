@@ -1,0 +1,6 @@
+@MVVMApi_HostAddress = http://localhost:5121
+
+GET {{MVVMApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

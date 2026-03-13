@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34902.65
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PracticeForMVVM", "PracticeForMVVM\PracticeForMVVM.csproj", "{473479D5-19CC-4F95-8644-AD2B7E268D33}"
+	ProjectSection(ProjectDependencies) = postProject
+		{9766C0B4-F275-46D7-AECA-450E05E9945D} = {9766C0B4-F275-46D7-AECA-450E05E9945D}
+	EndProjectSection
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MVVMApi", "MVVMApi\MVVMApi.csproj", "{9766C0B4-F275-46D7-AECA-450E05E9945D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{473479D5-19CC-4F95-8644-AD2B7E268D33}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{473479D5-19CC-4F95-8644-AD2B7E268D33}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{473479D5-19CC-4F95-8644-AD2B7E268D33}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{473479D5-19CC-4F95-8644-AD2B7E268D33}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9766C0B4-F275-46D7-AECA-450E05E9945D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9766C0B4-F275-46D7-AECA-450E05E9945D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9766C0B4-F275-46D7-AECA-450E05E9945D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9766C0B4-F275-46D7-AECA-450E05E9945D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B870F5F7-328B-4CA4-9D53-2C5EB3B1EA91}
+	EndGlobalSection
+EndGlobal
